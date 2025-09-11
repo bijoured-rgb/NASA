@@ -1,5 +1,5 @@
 // NASA APOD API configuration
-const API_KEY = 'cZ7v2g2zZehjCYnZMWTiwEfbKif2knt28XWD7NJ7';
+const API_KEY = '발급받은 API키';
 const BASE_URL = 'https://api.nasa.gov/planetary/apod';
 
 // DOM elements
@@ -455,3 +455,4 @@ function handleSwipe() {
         }
     }
 }
+
